@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "144918391632",
+    "project_id": "seby-1fb99",
+    "storage_bucket": "seby-1fb99.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:144918391632:android:f5e533e9550a5131fe1a55",
+        "android_client_info": {
+          "package_name": "com.example.seby"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "144918391632-ap1fpbao8k1vf3qofg814tkfs90eorvv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.seby",
+            "certificate_hash": "28c6d0fa7adc26ff46582d6757787101da9c46d6"
+          }
+        },
+        {
+          "client_id": "144918391632-drgaf6sm9570kgstvvk6o0km7t6pe1mh.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAddw8GMGIAZx4kzS4jLgd44Dnr9QgcrSU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "144918391632-drgaf6sm9570kgstvvk6o0km7t6pe1mh.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "144918391632-r9p8tsidphdrrfo1l6fvisfm9qv5sa7h.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.seby"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
